@@ -92,11 +92,11 @@ fi
 export HOME="$test_dir/fresh-home"
 install_dotfiles
 [[ -f "$HOME/.config/nvim/init.lua" ]]
-grep -Fxq 'theme = TokyoNight Night' "$HOME/.config/ghostty/config"
-[[ -f "$HOME/.config/tmux/tokyonight.conf" ]]
-grep -Fxq 'source-file ~/.config/tmux/tokyonight.conf' "$HOME/.config/tmux/tmux.conf"
-grep -Fq 'style = "night"' "$HOME/.config/nvim/lua/plugins/ui.lua"
-grep -Fxq 'theme "tokyonight_night"' "$HOME/.config/zellij/config.kdl"
+grep -Fxq 'theme = Gruvbox Dark' "$HOME/.config/ghostty/config"
+[[ -f "$HOME/.config/tmux/gruvbox.conf" ]]
+grep -Fxq 'source-file ~/.config/tmux/gruvbox.conf' "$HOME/.config/tmux/tmux.conf"
+grep -Fxq 'vim.cmd.colorscheme("gruvbox")' "$HOME/.config/nvim/lua/plugins/ui.lua"
+grep -Fxq 'theme "gruvbox-dark"' "$HOME/.config/zellij/config.kdl"
 [[ -f "$HOME/.config/tmux/scripts/layout.sh" ]]
 [[ -z "$(find "$HOME" -name '*.backup-*')" ]]
 
