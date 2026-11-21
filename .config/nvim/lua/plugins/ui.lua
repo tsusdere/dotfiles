@@ -1,5 +1,5 @@
-require("solarized-osaka").setup({ style = "vivid", transparent = true })
-vim.cmd.colorscheme("solarized-osaka")
+require("tokyonight").setup({ style = "night", transparent = true })
+vim.cmd.colorscheme("tokyonight-night")
 
 require("mini.icons").setup()
 require("mini.icons").mock_nvim_web_devicons()

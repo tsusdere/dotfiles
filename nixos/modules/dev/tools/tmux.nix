@@ -19,7 +19,6 @@
 	unbind C-b
 	set-option -g prefix C-a
 	bind-key C-a send-prefix
-	set -g status-style 'bg=#333333 fg=#5eacd3'
 
 	# vim-like pane switching
 	bind -r ^ last-window
@@ -68,6 +67,6 @@
 
 	bind '"' split-window -v -c "#{pane_current_path}"
 	bind % split-window -h -c "#{pane_current_path}"
-    '';
+    '' + builtins.readFile ../../../../.config/tmux/tokyonight.conf;
   };
 }
