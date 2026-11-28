@@ -1,17 +1,17 @@
-theme "gruvbox-dark"
+theme "catppuccin-mocha"
 
 themes {
-    gruvbox-dark {
-        fg "#ebdbb2"
-        bg "#282828"
-        black "#282828"
-        red "#fb4934"
-        green "#b8bb26"
-        yellow "#fabd2f"
-        blue "#83a598"
-        magenta "#d3869b"
-        cyan "#8ec07c"
-        white "#ebdbb2"
-        orange "#fe8019"
+    catppuccin-mocha {
+        fg "#cdd6f4"
+        bg "#1e1e2e"
+        black "#181825"
+        red "#f38ba8"
+        green "#a6e3a1"
+        yellow "#f9e2af"
+        blue "#89b4fa"
+        magenta "#cba6f7"
+        cyan "#94e2d5"
+        white "#bac2de"
+        orange "#fab387"
     }
 }

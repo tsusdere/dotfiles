@@ -1,5 +1,4 @@
 local repositories = {
-  "ellisonleao/gruvbox.nvim",
   "nvim-mini/mini.icons",
   "folke/snacks.nvim",
   "folke/trouble.nvim",
@@ -24,6 +23,10 @@ local repositories = {
 local packages = vim.tbl_map(function(repository)
   return { src = "https://github.com/" .. repository }
 end, repositories)
+packages[#packages + 1] = {
+  src = "https://github.com/catppuccin/nvim",
+  name = "catppuccin",
+}
 packages[#packages + 1] = {
   src = "https://github.com/saghen/blink.cmp",
   version = vim.version.range("^1"),

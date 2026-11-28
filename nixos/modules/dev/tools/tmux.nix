@@ -67,6 +67,6 @@
 
 	bind '"' split-window -v -c "#{pane_current_path}"
 	bind % split-window -h -c "#{pane_current_path}"
-    '' + builtins.readFile ../../../../.config/tmux/gruvbox.conf;
+    '' + builtins.readFile ../../../../.config/tmux/catppuccin-mocha.conf;
   };
 }

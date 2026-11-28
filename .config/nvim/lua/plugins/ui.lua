@@ -1,9 +1,10 @@
 vim.o.background = "dark"
-require("gruvbox").setup({
-  transparent_mode = true,
-  overrides = { NormalFloat = { bg = "NONE" } },
+require("catppuccin").setup({
+  flavour = "mocha",
+  transparent_background = true,
+  float = { transparent = true },
 })
-vim.cmd.colorscheme("gruvbox")
+vim.cmd.colorscheme("catppuccin-mocha")
 
 require("mini.icons").setup()
 require("mini.icons").mock_nvim_web_devicons()

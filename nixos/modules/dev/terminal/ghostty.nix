@@ -19,7 +19,7 @@
     settings = {
       font-family = "Maple Mono NF CN";
       font-size = 13;
-      theme = "Gruvbox Dark";
+      theme = "Catppuccin Mocha";
       selection-invert-fg-bg= true;
       bold-is-bright = true;
       minimum-contrast=2;
