@@ -92,11 +92,11 @@ fi
 export HOME="$test_dir/fresh-home"
 install_dotfiles
 [[ -f "$HOME/.config/nvim/init.lua" ]]
-grep -Fxq 'theme = Catppuccin Mocha' "$HOME/.config/ghostty/config"
-[[ -f "$HOME/.config/tmux/catppuccin-mocha.conf" ]]
-grep -Fxq 'source-file ~/.config/tmux/catppuccin-mocha.conf' "$HOME/.config/tmux/tmux.conf"
-grep -Fxq 'vim.cmd.colorscheme("catppuccin-mocha")' "$HOME/.config/nvim/lua/plugins/ui.lua"
-grep -Fxq 'theme "catppuccin-mocha"' "$HOME/.config/zellij/config.kdl"
+grep -Fxq 'theme = Kanagawa Dragon' "$HOME/.config/ghostty/config"
+[[ -f "$HOME/.config/tmux/gruvbox.conf" ]]
+grep -Fxq 'source-file ~/.config/tmux/gruvbox.conf' "$HOME/.config/tmux/tmux.conf"
+grep -Fxq 'vim.cmd.colorscheme("gruvbox")' "$HOME/.config/nvim/lua/plugins/ui.lua"
+grep -Fxq 'theme "gruvbox-dark"' "$HOME/.config/zellij/config.kdl"
 [[ -f "$HOME/.config/tmux/scripts/layout.sh" ]]
 [[ -z "$(find "$HOME" -name '*.backup-*')" ]]
 

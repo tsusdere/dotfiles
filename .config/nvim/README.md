@@ -1,7 +1,7 @@
 # Neovim
 
 Standalone configuration inspired by craftzdog/dotfiles, with transparent
-Catppuccin Mocha, Oil, Snacks, Lualine, Incline, native LSP, Blink completion,
+Gruvbox Dark, Oil, Snacks, Lualine, Incline, native LSP, Blink completion,
 Treesitter, Conform, Git tools, and Copilot suggestions. No LazyVim or lazy.nvim.
 
 ## Installation

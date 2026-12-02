@@ -19,7 +19,7 @@
     settings = {
       font-family = "Maple Mono NF CN";
       font-size = 13;
-      theme = "Catppuccin Mocha";
+      theme = "Kanagawa Dragon";
       selection-invert-fg-bg= true;
       bold-is-bright = true;
       minimum-contrast=2;

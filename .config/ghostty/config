@@ -50,7 +50,7 @@ term = "xterm-256color"
 macos-option-as-alt = true
 macos-titlebar-style = transparent
 
-theme = Catppuccin Mocha
+theme = Kanagawa Dragon
 
 background-opacity = 0.9
 background-blur-radius = 20
