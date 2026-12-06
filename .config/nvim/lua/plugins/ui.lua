@@ -1,9 +1,10 @@
 vim.o.background = "dark"
-require("gruvbox").setup({
-  transparent_mode = true,
-  overrides = { NormalFloat = { bg = "NONE" } },
+require("tokyonight").setup({
+  style = "night",
+  transparent = true,
+  styles = { floats = "transparent" },
 })
-vim.cmd.colorscheme("gruvbox")
+vim.cmd.colorscheme("tokyonight-night")
 
 require("mini.icons").setup()
 require("mini.icons").mock_nvim_web_devicons()
