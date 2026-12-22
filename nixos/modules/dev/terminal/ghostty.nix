@@ -19,7 +19,8 @@
     settings = {
       font-family = "Maple Mono NF CN";
       font-size = 13;
-      theme = "TokyoNight Night";
+      theme = "Atom One Dark";
+      background = "#191c22";
       selection-invert-fg-bg= true;
       bold-is-bright = true;
       minimum-contrast=2;

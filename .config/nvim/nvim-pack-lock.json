@@ -37,6 +37,10 @@
       "rev": "debd628e9395f7a9da57bdc31ce75ca6b40a880b",
       "src": "https://github.com/b0o/incline.nvim"
     },
+    "jellybeans.nvim": {
+      "rev": "e732023eed419be0efb0bf47569cc12e7cdda6a1",
+      "src": "https://github.com/WTFox/jellybeans.nvim"
+    },
     "kanagawa.nvim": {
       "rev": "bb85e4bfc8d89b0e62c8fa53ccdd13d12e2f77b3",
       "src": "https://github.com/rebelot/kanagawa.nvim"
@@ -80,6 +84,10 @@
     "oil.nvim": {
       "rev": "d3733d933833a0e59b813ecec99341527adf0c28",
       "src": "https://github.com/stevearc/oil.nvim"
+    },
+    "onedark.nvim": {
+      "rev": "b011f0eb58f2ffb2d84dc10017e28f3adf6db5a3",
+      "src": "https://github.com/navarasu/onedark.nvim"
     },
     "snacks.nvim": {
       "rev": "882c996cf28183f4d63640de0b4c02ec886d01f2",
