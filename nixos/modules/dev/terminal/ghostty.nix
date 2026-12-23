@@ -9,6 +9,9 @@
 #
 ###########################################################
 {
+  xdg.configFile."ghostty/themes/Solarized Osaka".source =
+    ../../../../.config/ghostty/themes + "/Solarized Osaka";
+
   programs.ghostty = {
     enable = true;
     package = pkgs.ghostty; # the stable version
@@ -19,8 +22,7 @@
     settings = {
       font-family = "Maple Mono NF CN";
       font-size = 13;
-      theme = "TokyoNight Night";
-      background = "#191c22";
+      theme = "Solarized Osaka";
       selection-invert-fg-bg= true;
       bold-is-bright = true;
       minimum-contrast=2;

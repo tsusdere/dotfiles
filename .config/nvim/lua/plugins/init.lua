@@ -1,5 +1,5 @@
 local repositories = {
-  "folke/tokyonight.nvim",
+  "craftzdog/solarized-osaka.nvim",
   "nvim-mini/mini.icons",
   "folke/snacks.nvim",
   "folke/trouble.nvim",
