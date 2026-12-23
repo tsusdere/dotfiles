@@ -50,7 +50,7 @@ term = "xterm-256color"
 macos-option-as-alt = true
 macos-titlebar-style = transparent
 
-theme = Atom One Dark
+theme = TokyoNight Night
 background = #191c22
 
 background-opacity = 1

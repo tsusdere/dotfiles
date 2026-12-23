@@ -1,10 +1,10 @@
 vim.o.background = "dark"
-require("onedark").setup({
-  style = "dark",
+require("tokyonight").setup({
+  style = "night",
   transparent = true,
-  highlights = { NormalFloat = { bg = "NONE" } },
+  styles = { floats = "transparent" },
 })
-vim.cmd.colorscheme("onedark")
+vim.cmd.colorscheme("tokyonight-night")
 
 require("mini.icons").setup()
 require("mini.icons").mock_nvim_web_devicons()
@@ -25,7 +25,7 @@ require("snacks").setup({
 })
 
 require("lualine").setup({
-  options = { theme = "onedark", globalstatus = true },
+  options = { theme = "tokyonight", globalstatus = true },
   sections = {
     lualine_a = { "mode" },
     lualine_b = { "branch" },
