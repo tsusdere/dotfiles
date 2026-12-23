@@ -52,7 +52,7 @@ macos-titlebar-style = transparent
 
 theme = Solarized Osaka
 
-background-opacity = 1
+background-opacity = 0.97
 background-blur-radius = 20
 #Visuals
 
