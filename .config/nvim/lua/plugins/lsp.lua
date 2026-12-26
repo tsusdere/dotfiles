@@ -26,7 +26,12 @@ vim.lsp.config("lua_ls", {
 })
 
 vim.lsp.config("yamlls", { settings = { yaml = { keyOrdering = false } } })
-vim.lsp.enable({ "lua_ls", "vtsls", "pyright", "bashls", "jsonls", "yamlls", "marksman" })
+vim.lsp.config("sourcekit", {
+  cmd = vim.fn.has("mac") == 1 and vim.fn.executable("sourcekit-lsp") == 0 and { "xcrun", "sourcekit-lsp" }
+    or { "sourcekit-lsp" },
+  filetypes = { "swift", "objc", "objcpp" },
+})
+vim.lsp.enable({ "lua_ls", "vtsls", "pyright", "bashls", "jsonls", "yamlls", "marksman", "sourcekit" })
 
 vim.api.nvim_create_autocmd("LspAttach", {
   group = vim.api.nvim_create_augroup("DotfilesLsp", { clear = true }),

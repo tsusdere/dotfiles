@@ -1,7 +1,7 @@
 # Neovim
 
 Standalone configuration inspired by craftzdog/dotfiles, with transparent
-Solarized Osaka, Oil, Snacks, Lualine, Incline, native LSP, Blink completion,
+TokyoNight Night, Oil, Snacks, Lualine, Incline, native LSP, Blink completion,
 Treesitter, Conform, Git tools, and Copilot suggestions. No LazyVim or lazy.nvim.
 
 ## Installation
@@ -9,6 +9,13 @@ Treesitter, Conform, Git tools, and Copilot suggestions. No LazyVim or lazy.nvim
 Requires Neovim 0.12+, Git, curl, a C compiler, Node.js/npm, Python/pip, and
 ripgrep for project search. Lazygit is needed for the Git terminal UI. Use a Nerd
 Font for icons. Language tools and the Treesitter CLI are managed by Mason.
+
+Swift and Objective-C use SourceKit-LSP from the Swift toolchain, not Mason.
+On macOS, the installer installs Xcode Command Line Tools; Neovim uses
+`sourcekit-lsp` on PATH (including Swiftly toolchains), falling back to
+`xcrun sourcekit-lsp`. On Linux, install a Swift toolchain from
+[swift.org](https://swift.org/install/) and put its `usr/bin` directory on PATH.
+Build Swift packages with `swift build` to keep cross-module navigation current.
 
 The dotfile installers link this directory to `~/.config/nvim` and run:
 
@@ -67,4 +74,5 @@ plugins to that lockfile without upgrading them.
 
 Use `:Mason` for language tools, `:MasonToolsUpdate` to update them, and `:TSUpdate`
 to update parsers. Lua, TypeScript/JavaScript, Python, Bash, JSON, YAML, and
-Markdown have language servers and format-on-save configured.
+Markdown have language servers and format-on-save configured. Swift and
+Objective-C have SourceKit-LSP completion, diagnostics, and navigation enabled.

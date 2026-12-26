@@ -1,9 +1,9 @@
 vim.o.background = "dark"
-require("solarized-osaka").setup({
+require("tokyonight").setup({
   transparent = true,
-  styles = { floats = "transparent" },
+  styles = { sidebars = "transparent", floats = "transparent" },
 })
-vim.cmd.colorscheme("solarized-osaka")
+vim.cmd.colorscheme("tokyonight-night")
 
 require("mini.icons").setup()
 require("mini.icons").mock_nvim_web_devicons()
@@ -24,7 +24,7 @@ require("snacks").setup({
 })
 
 require("lualine").setup({
-  options = { theme = "solarized-osaka", globalstatus = true },
+  options = { theme = "tokyonight-night", globalstatus = true },
   sections = {
     lualine_a = { "mode" },
     lualine_b = { "branch" },

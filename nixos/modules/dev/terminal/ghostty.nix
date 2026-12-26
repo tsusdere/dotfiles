@@ -1,4 +1,6 @@
 {
+  config,
+  lib,
   pkgs,
   ghostty,
   ...
@@ -22,7 +24,11 @@
     settings = {
       font-family = "Maple Mono NF CN";
       font-size = 13;
-      theme = "Solarized Osaka";
+      theme =
+        if lib.versionOlder config.programs.ghostty.package.version "1.2.0" then
+          "tokyonight_night"
+        else
+          "TokyoNight Night";
       selection-invert-fg-bg= true;
       bold-is-bright = true;
       minimum-contrast=2;
